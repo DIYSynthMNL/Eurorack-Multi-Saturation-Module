@@ -151,6 +151,8 @@ Rev 0.1 in black
 
 ## Circuit walkthrough
 
+Open the two schematics side by side in your browser to follow the signal between boards. [Board A](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FDIYSynthMNL%2FEurorack-Multi-Saturation-Module%2Fblob%2Fmain%2Fkicad%2FMulti_Saturation_Board_A.kicad_sch&view=schematic) shows the transformer and opto stage (U3), while [Board B](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FDIYSynthMNL%2FEurorack-Multi-Saturation-Module%2Fblob%2Fmain%2Fkicad%2FMulti_Saturation_Board_B.kicad_sch&view=schematic) shows the wet and dry gain trimmers (RV2 and RV3).
+
 Three saturation stages in series, each individually bypassable from the front panel, then a CV-controlled wet/dry mix:
 
 ```
