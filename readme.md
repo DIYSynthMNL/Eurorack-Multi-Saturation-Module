@@ -151,6 +151,8 @@ Rev 0.1 in black
 
 ## Circuit walkthrough
 
+**ECAD Forge** · [Board A schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FDIYSynthMNL%2FEurorack-Multi-Saturation-Module%2Fblob%2Fmain%2Fkicad%2FMulti_Saturation_Board_A.kicad_sch&view=schematic) · [Board B schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FDIYSynthMNL%2FEurorack-Multi-Saturation-Module%2Fblob%2Fmain%2Fkicad%2FMulti_Saturation_Board_B.kicad_sch&view=schematic)
+
 Three saturation stages in series, each individually bypassable from the front panel, then a CV-controlled wet/dry mix:
 
 ```
